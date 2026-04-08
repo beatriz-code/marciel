@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano Maciel - G30IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #cbd5e1;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .tab-button.active {
+            background-color: #ea580c;
+            color: white;
+            box-shadow: 0 10px 15px -3px rgba(234, 88, 12, 0.3);
+        }
+        .g30-logo {
+            font-style: italic;
+            font-weight: 900;
+            letter-spacing: -0.05em;
+            color: #FF6B00;
+        }
+        .glass-card {
+            background: rgba(17, 17, 17, 1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .orange-shadow {
+            box-shadow: 0 0 20px rgba(234, 88, 12, 0.3);
+        }
+    </style>
+</head>
+<body class="pb-12">
+
+    <!-- Header -->
+    <header class="border-b border-white/10 bg-black/50 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto p-4 md:p-6 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="flex items-center gap-6">
+                <span class="text-4xl g30-logo select-none">G30IA</span>
+                <div class="h-8 w-px bg-white/10 hidden md:block"></div>
+                <div>
+                    <h1 class="text-xl font-bold text-white tracking-tight">Plano Maciel</h1>
+                    <p class="text-orange-500 text-xs font-bold uppercase tracking-widest">Implementação Estratégica</p>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap items-center gap-3">
+                <a href="https://giovanag30.github.io/blocodeliga-o/" target="_blank" class="flex items-center gap-2 bg-orange-600 hover:bg-orange-500 text-white px-5 py-2.5 rounded-full text-sm font-bold orange-shadow transition-all transform hover:scale-105">
+                    <i data-lucide="zap" class="w-4 h-4"></i> Bloco de Ligação
+                </a>
+                <div class="flex items-center gap-2 bg-white/5 border border-white/10 text-slate-300 px-4 py-2 rounded-full text-sm font-medium">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-orange-500"></i>
+                    WhatsApp Alinhado
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-4 md:p-8">
+        <!-- Navigation Tabs -->
+        <div class="flex gap-1 mb-8 bg-white/5 p-1 rounded-2xl w-fit border border-white/10 overflow-x-auto max-w-full">
+            <button onclick="showTab('processo')" id="btn-processo" class="tab-button active flex items-center gap-2 px-6 py-2.5 rounded-xl font-bold text-sm transition-all text-slate-500 hover:text-white">
+                <i data-lucide="users" class="w-4 h-4"></i> Fluxo & Funil
+            </button>
+            <button onclick="showTab('treinamentos')" id="btn-treinamentos" class="tab-button flex items-center gap-2 px-6 py-2.5 rounded-xl font-bold text-sm transition-all text-slate-500 hover:text-white">
+                <i data-lucide="play-circle" class="w-4 h-4"></i> Treinamentos
+            </button>
+            <button onclick="showTab('ferramentas')" id="btn-ferramentas" class="tab-button flex items-center gap-2 px-6 py-2.5 rounded-xl font-bold text-sm transition-all text-slate-500 hover:text-white">
+                <i data-lucide="link" class="w-4 h-4"></i> Ferramentas
+            </button>
+        </div>
+
+        <!-- Section: Processo -->
+        <div id="tab-processo" class="tab-content active space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Papel SDR -->
+                <div class="glass-card p-8 rounded-3xl hover:border-orange-500/30 transition-colors shadow-2xl">
+                    <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+                        <div class="p-2 bg-orange-500/10 rounded-lg"><i data-lucide="users" class="text-orange-500 w-5 h-5"></i></div>
+                        Papel da SDR
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3 text-slate-400 group">
+                            <div class="w-1.5 h-1.5 rounded-full bg-orange-500"></div>
+                            <span class="text-sm group-hover:text-slate-200 transition-colors">Receber leads do Tráfego</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-slate-400 group">
+                            <div class="w-1.5 h-1.5 rounded-full bg-orange-500"></div>
+                            <span class="text-sm group-hover:text-slate-200 transition-colors">Coletar Nome e CPF</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-slate-400 group">
+                            <div class="w-1.5 h-1.5 rounded-full bg-orange-500"></div>
+                            <span class="text-sm group-hover:text-slate-200 transition-colors">Identificar o que o cliente procura</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-slate-400 group">
+                            <div class="w-1.5 h-1.5 rounded-full bg-orange-500"></div>
+                            <span class="text-sm group-hover:text-slate-200 transition-colors">Encaminhar contacto ao vendedor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Funil Planilha -->
+                <div class="glass-card p-8 rounded-3xl hover:border-orange-500/30 transition-colors shadow-2xl">
+                    <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+                        <div class="p-2 bg-orange-500/10 rounded-lg"><i data-lucide="clipboard-list" class="text-orange-500 w-5 h-5"></i></div>
+                        Atualização da Planilha
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3 p-4 bg-white/5 border border-white/10 rounded-2xl">
+                            <i data-lucide="calendar" class="w-5 h-5 text-orange-500"></i>
+                            <div>
+                                <p class="font-bold text-white text-sm">Novo Status: Agendados</p>
+                                <p class="text-[10px] text-slate-500 uppercase tracking-wider font-bold">Fluxo de Venda</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-white/5 border border-white/10 rounded-2xl">
+                            <i data-lucide="users" class="w-5 h-5 text-red-500"></i>
+                            <div>
+                                <p class="font-bold text-white text-sm">Novo Status: Não Compareceram</p>
+                                <p class="text-[10px] text-slate-500 uppercase tracking-wider font-bold">Recuperação de Leads</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- O COMBO: PLANILHA + BLOCO -->
+            <div class="bg-gradient-to-br from-[#111] to-[#1a1a1a] border border-white/10 p-8 rounded-3xl relative overflow-hidden">
+                <div class="relative z-10">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                        <div class="flex items-center gap-3">
+                            <div class="p-2 bg-indigo-500/10 rounded-lg"><i data-lucide="layers" class="w-6 h-6 text-indigo-400"></i></div>
+                            <h3 class="text-xl font-bold text-white tracking-tight">Estratégia Combo: Planilha + Bloco</h3>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-8 max-w-2xl leading-relaxed">
+                        Operação de alta performance: O vendedor deve trabalhar com as <strong>duas ferramentas abertas</strong>. Elas formam o ecossistema perfeito para conversão.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-black/40 backdrop-blur-sm p-6 rounded-2xl border border-white/5 hover:border-white/20 transition-all">
+                            <div class="flex items-center gap-2 mb-3 text-white font-bold">
+                                <i data-lucide="clipboard-list" class="w-4 h-4 text-green-500"></i>
+                                1. Planilha (A Base)
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Onde o vendedor escolhe a lista de leads e regista as observações detalhadas após a conversa. É o histórico vital.
+                            </p>
+                        </div>
+                        <div class="bg-black/40 backdrop-blur-sm p-6 rounded-2xl border border-white/5 hover:border-orange-500/50 transition-all">
+                            <div class="flex items-center gap-2 mb-3 text-white font-bold">
+                                <i data-lucide="zap" class="w-4 h-4 text-orange-500"></i>
+                                2. Bloco (O Motor)
+                            </div>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                O dashboard de produtividade. Serve para manter o ritmo de "play" no foco e cronometrar o tempo de ligação.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DEEP WORK BANNER -->
+            <div class="bg-orange-600 p-1 rounded-3xl shadow-[0_20px_50px_rgba(234,88,12,0.2)]">
+                <div class="bg-black rounded-[22px] p-8 relative overflow-hidden">
+                    <div class="relative z-10 flex flex-col md:flex-row justify-between gap-8">
+                        <div class="max-w-xl">
+                            <div class="flex items-center gap-3 mb-4">
+                                <i data-lucide="zap" class="w-6 h-6 text-orange-500"></i>
+                                <h3 class="text-2xl font-black text-white italic tracking-tighter uppercase">Deep Work: Foco em Agendamento</h3>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                O Bloco de Ligação é o gatilho mental para o <strong>estado de fluxo</strong>. Quando o vendedor abre o bloco junto com a planilha, o único objetivo permitido é <strong>AGENDAR</strong>.
+                            </p>
+                            <div class="flex flex-wrap gap-4">
+                                <div class="flex items-center gap-2 text-xs font-bold text-white bg-white/5 px-4 py-2 rounded-full border border-white/10">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5 text-orange-500"></i> Time-Blocking
+                                </div>
+                                <div class="flex items-center gap-2 text-xs font-bold text-white bg-white/5 px-4 py-2 rounded-full border border-white/10">
+                                    <i data-lucide="target" class="w-3.5 h-3.5 text-orange-500"></i> Foco Total
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col justify-center">
+                            <a href="https://giovanag30.github.io/blocodeliga-o/" target="_blank" class="bg-orange-600 hover:bg-orange-500 text-white px-8 py-4 rounded-2xl font-black text-center transition-all transform hover:scale-105 active:scale-95 flex items-center justify-center gap-3">
+                                INICIAR BLOCO <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Treinamentos -->
+        <div id="tab-treinamentos" class="tab-content space-y-8 animate-in fade-in">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Especialista -->
+                <div class="glass-card p-8 rounded-3xl relative overflow-hidden group">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="p-4 bg-white/5 rounded-2xl border border-white/10 text-orange-500">
+                            <i data-lucide="user-plus" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-black text-xl text-white tracking-tight">Especialista de Pré-atendimento</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 w-6 h-6 rounded-lg border-2 border-white/10 bg-white/5 flex items-center justify-center"></div>
+                                <span class="text-sm font-bold text-slate-300 leading-snug">Assistir conteúdo de Pré-atendimento (Obrigatório)</span>
+                            </div>
+                            <a href="https://g30educacaoautomotiva.curseduca.pro/m/lessons/g30-class-programa-g30?classId=2387" target="_blank" class="ml-10 inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-white bg-orange-600 hover:bg-orange-500 px-5 py-2.5 rounded-xl w-fit transition-all shadow-lg">
+                                <i data-lucide="play" class="w-3 h-3 fill-current"></i> Assistir Aula
+                            </a>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="mt-1 w-6 h-6 rounded-lg border-2 border-white/10 bg-white/5 flex items-center justify-center"></div>
+                            <span class="text-sm font-bold text-slate-300 leading-snug">Reunião com Giovana (A combinar)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vendedores -->
+                <div class="glass-card p-8 rounded-3xl relative overflow-hidden group">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="p-4 bg-white/5 rounded-2xl border border-white/10 text-orange-500">
+                            <i data-lucide="target" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-black text-xl text-white tracking-tight">Vendedores (Vendedor Turbo)</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 w-6 h-6 rounded-lg border-2 border-white/10 bg-white/5 flex items-center justify-center"></div>
+                                <span class="text-sm font-bold text-slate-300 leading-snug">Assistir conteúdo Vendedor Turbo</span>
+                            </div>
+                            <a href="https://g30educacaoautomotiva.curseduca.pro/m/lessons/vendedor-turbo-programa-g30?classId=2977" target="_blank" class="ml-10 inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-white bg-orange-600 hover:bg-orange-500 px-5 py-2.5 rounded-xl w-fit transition-all shadow-lg">
+                                <i data-lucide="play" class="w-3 h-3 fill-current"></i> Assistir Aula
+                            </a>
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start gap-4">
+                                <div class="mt-1 w-6 h-6 rounded-lg border-2 border-white/10 bg-white/5 flex items-center justify-center"></div>
+                                <span class="text-sm font-bold text-slate-300 leading-snug">Assistir conteúdo de Pré-atendimento</span>
+                            </div>
+                            <a href="https://g30educacaoautomotiva.curseduca.pro/m/lessons/g30-class-programa-g30?classId=2387" target="_blank" class="ml-10 inline-flex items-center gap-3 text-xs font-black uppercase tracking-widest text-white bg-orange-600 hover:bg-orange-500 px-5 py-2.5 rounded-xl w-fit transition-all shadow-lg">
+                                <i data-lucide="play" class="w-3 h-3 fill-current"></i> Assistir Aula
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Ferramentas -->
+        <div id="tab-ferramentas" class="tab-content space-y-8 animate-in fade-in">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="glass-card p-8 rounded-3xl hover:border-orange-500/50 transition-all flex flex-col h-full">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                            <i data-lucide="link" class="w-6 h-6 text-orange-500"></i>
+                        </div>
+                        <span class="text-[10px] font-black uppercase tracking-[2px] bg-white/10 text-slate-400 px-3 py-1.5 rounded-full">Google Sheets</span>
+                    </div>
+                    <h4 class="font-black text-xl text-white mb-2 tracking-tight">Planilha de Acompanhamento</h4>
+                    <p class="text-sm text-slate-500 mb-6 leading-relaxed">Gestão principal dos clientes. Onde o lead "mora" e o histórico é salvo para análise futura.</p>
+                    <a href="#" class="inline-flex items-center gap-2 text-sm font-black text-orange-500 hover:text-orange-400 mt-auto uppercase tracking-wider">
+                        Abrir agora <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="glass-card p-8 rounded-3xl border-orange-500 hover:border-orange-500/50 transition-all flex flex-col h-full">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-4 rounded-2xl bg-orange-600">
+                            <i data-lucide="phone-call" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <span class="text-[10px] font-black uppercase tracking-[2px] bg-white/10 text-slate-400 px-3 py-1.5 rounded-full">Web App</span>
+                    </div>
+                    <h4 class="font-black text-xl text-white mb-2 tracking-tight">Bloco de Ligação</h4>
+                    <p class="text-sm text-slate-500 mb-6 leading-relaxed">Dashboard de alta performance para momentos de foco total em agendamentos de leads.</p>
+                    <div class="mb-8 p-4 bg-orange-500/5 border-l-2 border-orange-500 rounded-r-2xl">
+                        <p class="text-xs text-orange-200/80 leading-relaxed italic"><strong>Diferencial:</strong> Elimina distrações e garante o ritmo de chamadas sem se perder em outras abas.</p>
+                    </div>
+                    <a href="https://giovanag30.github.io/blocodeliga-o/" target="_blank" class="inline-flex items-center gap-2 text-sm font-black text-orange-500 hover:text-orange-400 mt-auto uppercase tracking-wider">
+                        Abrir agora <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="max-w-6xl mx-auto mt-12 pb-8 text-center border-t border-white/5 pt-8">
+        <div class="flex justify-center mb-4">
+            <span class="text-2xl g30-logo opacity-50 hover:opacity-100 transition-opacity">G30IA</span>
+        </div>
+        <p class="text-slate-600 text-[10px] font-bold uppercase tracking-[3px]">Plano de Implementação © 2024 — G30IA</p>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Tab Switching Logic
+        function showTab(tabId) {
+            // Hide all tab content
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.tab-button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show current tab and button active state
+            document.getElementById('tab-' + tabId).classList.add('active');
+            document.getElementById('btn-' + tabId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
